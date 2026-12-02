@@ -74,3 +74,6 @@ __pycache__/
 
 # Chengxue code -- local copy only
 /Chengxue_code/
+
+# macOS Finder metadata
+.DS_Store
